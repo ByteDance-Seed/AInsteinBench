@@ -29,7 +29,11 @@ curl -kLO https://raw.githubusercontent.com/gridaphobe/CRL/ET_2025_05/GetCompone
 chmod a+x GetComponents
 ./GetComponents --shallow https://bitbucket.org/einsteintoolkit/manifest/raw/ET_2025_05/einsteintoolkit.th
 # Then the curation/et/Cactus folder should be populated with the Einstein Toolkit code and tests.
+# the ADMConstraints Thorn are outdated but used in the docker, get it by
+git clone https://bitbucket.org/einsteintoolkit/einsteinanalysis.git
+cp -r einsteinanalysis/ADMConstraints .
 ```
+
 
 </details>
 
