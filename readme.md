@@ -188,7 +188,7 @@ For a full example, see `data/questions/msb_converted.jsonl`.
 
 ### Einstein Toolkit
 
-Edit the relevant part of `curation/et/config_server.json`:
+Edit the relevant part of `curation/et/config.json`:
 
 ```json
 {
