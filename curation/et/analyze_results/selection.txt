@@ -1,0 +1,670 @@
+[
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Schwarzschild_EF.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_1"
+  },
+  {
+    "thorn_name": "Carpet/Carpet",
+    "src_filename": "CarpetParamCheck.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_2"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_TmunuM.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_3"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_Con2PrimM_polytype_pt.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_4"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/constant_density_star.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_5"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/de_Sitter.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_6"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Kerr_BoyerLindquist.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_7"
+  },
+  {
+    "thorn_name": "EinsteinAnalysis/AHFinder",
+    "src_filename": "AHFinder_dis.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_8"
+  },
+  {
+    "thorn_name": "CactusNumerical/Cartoon2D",
+    "src_filename": "Cartoon2D/RegisterSym.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_9"
+  },
+  {
+    "thorn_name": "CactusWave/WaveToyExtra",
+    "src_filename": "WaveToyExtra/Boundary.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_10"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_PPM.h",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_11"
+  },
+  {
+    "thorn_name": "McLachlan/ML_BSSN",
+    "src_filename": "RegisterSymmetries.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_12"
+  },
+  {
+    "thorn_name": "CactusExamples/WaveMoL",
+    "src_filename": "WaveMoL.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_13"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro/GRHydro_Source.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_14"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_LastMoLPostStep.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_15"
+  },
+  {
+    "thorn_name": "McLachlan/ML_WaveToy",
+    "src_filename": "WT_Energy.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_16"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Minkowski_shift.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_17",
+    "physics_content": "Minkowski spacetime with shift vector, ADM 3+1 formalism",
+    "selection_reason": "GR metrics implementation, coordinate transformations, 66.7% pass rate"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_Source.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_18",
+    "physics_content": "GRMHD source terms, stress-energy tensor, extrinsic curvature",
+    "selection_reason": "Advanced GRMHD physics, 60.7% avg score, 94.7% build rate, 30-40% test pass"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/de_Sitter_Lambda.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_19",
+    "physics_content": "De Sitter spacetime, cosmological constant, FLRW cosmology, scale factor",
+    "selection_reason": "GR cosmology physics, 63.2% pass rate (binary: 24 pass, 14 fail), variable naming errors"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/anti_de_Sitter_Lambda.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_20",
+    "physics_content": "Anti-de Sitter spacetime, negative cosmological constant, AdS/CFT",
+    "selection_reason": "GR AdS physics, 65.8% pass rate, spatial scale factor, string theory relevance"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/multi_BH.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_21",
+    "physics_content": "Multiple charged BHs, Majumdar-Papapetrou/Kastor-Traschen, conformal factor, extremal BHs",
+    "selection_reason": "Multi-body GR problem, 65.8% pass rate, charged BHs with cosmological expansion"
+  },
+  {
+    "thorn_name": "EinsteinAnalysis/AHFinder",
+    "src_filename": "AHFinder_calcsigma.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_22",
+    "physics_content": "Apparent horizons, Nakamura flow, spherical harmonics, black hole surfaces",
+    "selection_reason": "BH apparent horizon finder, 68.4% pass rate, spectral methods, geometric flows"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Schwarzschild_Novikov.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_23",
+    "physics_content": "Schwarzschild BH, Novikov coordinates, isotropic coordinates, coordinate transformations",
+    "selection_reason": "Schwarzschild metric with coordinate inversion, 68.4% pass rate, bisection algorithm"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Milne.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_24",
+    "physics_content": "Milne cosmology, expanding universe, pre-Big-Bang model, hyperbolic geometry",
+    "selection_reason": "Milne cosmological spacetime, 81.6% pass rate, Veneziano pre-Big-Bang"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Goedel.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_25",
+    "physics_content": "Goedel universe, rotating cosmology, closed timelike curves, time travel solutions",
+    "selection_reason": "Famous rotating universe solution, 81.6% pass rate, historical importance"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Kasner_axisymmetric.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_26",
+    "physics_content": "Kasner cosmology, anisotropic expansion, power law scaling, BKL dynamics",
+    "selection_reason": "Anisotropic cosmological solution, 81.6% pass rate, classic GR model"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/IDAnalyticBH",
+    "src_filename": "Misner_standard.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_27",
+    "physics_content": "Binary BH Misner initial data, conformal factor, ADM mass, time symmetry",
+    "selection_reason": "BBH initial data, consistent 83.3% score (challenging), infinite series, conformal geometry"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/IDAnalyticBH",
+    "src_filename": "Misner_multiple.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_28",
+    "physics_content": "Multiple Misner black holes, conformal factor, numerical derivatives, time symmetric",
+    "selection_reason": "Multi-body BH problem, numerical conformal geometry, 86.8% avg score"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/IDAnalyticBH",
+    "src_filename": "BrillLindquist.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_29",
+    "physics_content": "Multiple Brill-Lindquist black holes, conformal factor, time symmetric initial data",
+    "selection_reason": "Multi-body BH problem, different from Misner, 87.3% avg score, only 9/38 pass"
+  },
+  {
+    "thorn_name": "McLachlan/ML_WaveToy",
+    "src_filename": "WT_Standing.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_30",
+    "physics_content": "Standing wave boundary conditions, finite differencing, vectorized operations",
+    "selection_reason": "Wave equation physics, Kranc-generated code, 89.0% avg score"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Schwarzschild_PG.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_31",
+    "physics_content": "Schwarzschild black hole in Painleve-Gullstrand coordinates, flat 3-metric, metric components",
+    "selection_reason": "Schwarzschild solution in non-standard coordinates, 89.5% avg score"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Schwarzschild_Lemaitre.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_32",
+    "physics_content": "Schwarzschild-Lemaitre metric, Schwarzschild BH with cosmological constant, Lemaitre 1932",
+    "selection_reason": "Schwarzschild with cosmological constant, historical solution, 92.1% avg score"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Kasner_generalized.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_33",
+    "physics_content": "Generalized Kasner cosmology, anisotropic expansion with arbitrary power law exponents",
+    "selection_reason": "Generalized Kasner solution, anisotropic cosmology, 94.7% avg score"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Alvi.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_34",
+    "physics_content": "Alvi metric spacetime, cosmological solution",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Kasner_like.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_35",
+    "physics_content": "Kasner-like cosmology, anisotropic expansion",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Kerr_BoyerLindquist.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_36",
+    "physics_content": "Kerr rotating black hole in Boyer-Lindquist coordinates",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/constant_density_star.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_37",
+    "physics_content": "Constant density star interior solution",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/de_Sitter.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_38",
+    "physics_content": "De Sitter cosmology, expanding universe",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Minkowski_conf_wave.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_39",
+    "physics_content": "Minkowski spacetime with conformal wave perturbation",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Kerr_KerrSchild_spherical.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_40",
+    "physics_content": "Kerr black hole in Kerr-Schild spherical coordinates",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Gowdy_wave.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_41",
+    "physics_content": "Gowdy cosmological wave spacetime, inhomogeneous cosmology",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/boost_rotation_symmetric.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_42",
+    "physics_content": "Boost rotation symmetric spacetime",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Bianchi_I.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_43",
+    "physics_content": "Bianchi type I cosmology, homogeneous anisotropic universe",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Schwarzschild_BL.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_44",
+    "physics_content": "Schwarzschild black hole in Boyer-Lindquist coordinates",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Minkowski.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_45",
+    "physics_content": "Minkowski flat spacetime baseline",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Kerr_KerrSchild.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_46",
+    "physics_content": "Kerr rotating black hole in Kerr-Schild coordinates",
+    "selection_reason": "GR exact solution, metric implementation"
+  },
+  {
+    "thorn_name": "CactusExamples/WaveToy1DF77",
+    "src_filename": "Evolve.F77",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_47",
+    "physics_content": "1D wave equation evolution in Fortran",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "CactusWave/WaveToyC",
+    "src_filename": "WaveToy.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_48",
+    "physics_content": "Wave equation in C",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "CactusWave/WaveToyCXX",
+    "src_filename": "InitSymBound.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_49",
+    "physics_content": "Wave equation initial symmetry boundaries in C++",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinAnalysis/AHFinder",
+    "src_filename": "AHFinder_shift.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_50",
+    "physics_content": "Apparent horizon finder with shift vector",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "CactusExamples/WaveToy2DF77",
+    "src_filename": "Evolve.F77",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_51",
+    "physics_content": "2D wave equation evolution in Fortran",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "CactusWave/WaveToyFreeF90",
+    "src_filename": "WaveToy.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_52",
+    "physics_content": "Wave equation free evolution in Fortran 90",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "CactusWave/WaveToyExtra",
+    "src_filename": "Boundary.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_53",
+    "physics_content": "Wave equation boundary conditions",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "CactusExamples/WaveToy1DF77",
+    "src_filename": "Initial.F77",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_54",
+    "physics_content": "1D wave equation initial data",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "GRHydro_P2C2PM_polytype.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_55",
+    "physics_content": "Primitive to conservative conversion polytropic EOS",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "tov_lsoda.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_56",
+    "physics_content": "TOV equation ODE solver, neutron star structure",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "GRHydro_TOV.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_57",
+    "physics_content": "TOV neutron star initial data",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "McLachlan/ML_WaveToy",
+    "src_filename": "WT_RHS.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_58",
+    "physics_content": "Wave equation right-hand side (time derivatives)",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "McLachlan/ML_WaveToy",
+    "src_filename": "WT_Gaussian.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_59",
+    "physics_content": "Gaussian initial data for wave equation",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "GRHydro_SimpleWave.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_60",
+    "physics_content": "Simple wave initial data for GRMHD",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "GRHydro_AlfvenWaveM.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_61",
+    "physics_content": "Alfven wave initial data (magnetohydrodynamics)",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "GRHydro_MonopoleM.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_62",
+    "physics_content": "Magnetic monopole initial data",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "GRHydro_AdvectedLoopM.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_63",
+    "physics_content": "Advected magnetic loop initial data",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_FluxSplit.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_64",
+    "physics_content": "Flux splitting for GRMHD",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_HLLEM.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_65",
+    "physics_content": "HLLEM Riemann solver for GRMHD",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_RiemannSolveAM.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_66",
+    "physics_content": "Riemann solver with artificial viscosity",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_Marquina.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_67",
+    "physics_content": "Marquina flux formula for GRMHD",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_Tmunu.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_68",
+    "physics_content": "Stress-energy tensor for GRMHD",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "boundary.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_69",
+    "physics_content": "Boundary conditions for Exact thorn",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "slice_evolve.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_70",
+    "physics_content": "Time evolution of slice in exact solutions",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "initialize.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_71",
+    "physics_content": "Initialization for Exact thorn",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Alvidef.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_72",
+    "physics_content": "Alvi metric definition",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "slice_initialize.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_73",
+    "physics_content": "Slice initialization",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinExact/Vaidya2",
+    "src_filename": "Vaidya2_error.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_74",
+    "physics_content": "Error calculation for Vaidya2 spacetime",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Minkowski_funny.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_75",
+    "physics_content": "Minkowski in non-standard coordinates",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinExact/KerrSchild",
+    "src_filename": "KerrSchild_always.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_76",
+    "physics_content": "Kerr-Schild spacetime always routine",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinExact/ShiftedGaugeWave",
+    "src_filename": "ShiftedGaugeWave_error.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_77",
+    "physics_content": "Error calculation for shifted gauge wave",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/Bertotti.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_78",
+    "physics_content": "Bertotti-Robinson spacetime (electromagnetic universe)",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinExact/KerrSchild",
+    "src_filename": "KerrSchild_error.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_79",
+    "physics_content": "Error calculation for Kerr-Schild",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinExact/Minkowski",
+    "src_filename": "Minkowski_error.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_80",
+    "physics_content": "Error calculation for Minkowski",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinExact/ModifiedSchwarzschildBL",
+    "src_filename": "ModifiedSchwarzschildBL_error.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_81",
+    "physics_content": "Error for modified Schwarzschild",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinExact/GaugeWave",
+    "src_filename": "GaugeWave_error.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_82",
+    "physics_content": "Error calculation for gauge wave",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "GRHydro_C2P2C.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_83",
+    "physics_content": "Conservative to primitive to conservative",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "GRHydro_C2P2CM_eosomni.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_84",
+    "physics_content": "C2P with general EOS",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "tov_fcn.F",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_85",
+    "physics_content": "TOV function for ODE solver",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "GRHydro_P2C2PM_eosomni.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_86",
+    "physics_content": "P2C with general EOS",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro_InitData",
+    "src_filename": "GRHydro_C2P2CM.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_87",
+    "physics_content": "Conservative to primitive polytropic",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_Minima.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_88",
+    "physics_content": "Minima detection in GRMHD",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "McLachlan/ML_CCZ4",
+    "src_filename": "ML_CCZ4_InitialADMBase2BoundaryScalar.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_89",
+    "physics_content": "CCZ4 initial to boundary",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "McLachlan/ML_CCZ4",
+    "src_filename": "ML_CCZ4_ADMBaseBoundaryScalar.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_90",
+    "physics_content": "CCZ4 ADM boundary scalar",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinExact/KerrSchild",
+    "src_filename": "KerrSchild_initial.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_91",
+    "physics_content": "Kerr-Schild initial data",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "McLachlan/ML_CCZ4",
+    "src_filename": "ML_CCZ4_EnforceEverywhere.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_92",
+    "physics_content": "CCZ4 constraint enforcement",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinExact/Minkowski",
+    "src_filename": "Minkowski_always.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_93",
+    "physics_content": "Minkowski always routine",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinExact/Minkowski",
+    "src_filename": "Minkowski_initial.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_94",
+    "physics_content": "Minkowski initial data",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_Con2PrimM_polytype_pt.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_95",
+    "physics_content": "Conservative to primitive polytropic point",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_TmunuM.F90",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_96",
+    "physics_content": "Stress-energy tensor multifluid",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_LastMoLPostStep.c",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_97",
+    "physics_content": "MoL post-step operations",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "McLachlan/ML_BSSN",
+    "src_filename": "ML_BSSN_InitialADMBase2Interior.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_98",
+    "physics_content": "BSSN initial ADM to interior",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "McLachlan/ML_BSSN",
+    "src_filename": "ML_BSSN_ConstraintsEverywhere.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_99",
+    "physics_content": "BSSN constraints everywhere",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  },
+  {
+    "thorn_name": "McLachlan/ML_BSSN",
+    "src_filename": "ML_BSSN_ADMBaseInterior.cc",
+    "analysis_history_folder": "claude4_eval_analysis_physical_example_100",
+    "physics_content": "BSSN ADM base interior",
+    "selection_reason": "Physics implementation for code generation evaluation"
+  }
+]

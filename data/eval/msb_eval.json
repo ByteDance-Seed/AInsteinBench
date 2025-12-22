@@ -1,0 +1,56 @@
+[
+  {
+    "question_id": "MSB_AMReX-Codes_amrex_pr4552",
+    "question_type": "multi_swe_bench",
+    "index": 0,
+    "org": "AMReX-Codes",
+    "repo": "amrex",
+    "pr_number": 4552,
+    "docker_image": "mswebench/amrex-codes_m_amrex:pr-4552",
+    "test_result": {
+      "exit_code": 1,
+      "passed_count": 1,
+      "failed_count": 0,
+      "total_count": 1,
+      "passed_tests": [
+        "amrex_test"
+      ],
+      "failed_tests": []
+    },
+    "score_result": {
+      "overall_score": 100.0,
+      "tests_passed": 1,
+      "tests_failed": 0,
+      "tests_total": 1
+    },
+    "timestamp": "2025-12-16T11:10:08.058979",
+    "success": true
+  },
+  {
+    "question_id": "MSB_AMReX-Codes_amrex_pr4163",
+    "question_type": "multi_swe_bench",
+    "index": 1,
+    "org": "AMReX-Codes",
+    "repo": "amrex",
+    "pr_number": 4163,
+    "docker_image": "mswebench/amrex-codes_m_amrex:pr-4163",
+    "test_result": {
+      "exit_code": 1,
+      "passed_count": 1,
+      "failed_count": 0,
+      "total_count": 1,
+      "passed_tests": [
+        "amrex_test"
+      ],
+      "failed_tests": []
+    },
+    "score_result": {
+      "overall_score": 100.0,
+      "tests_passed": 1,
+      "tests_failed": 0,
+      "tests_total": 1
+    },
+    "timestamp": "2025-12-16T11:10:08.901696",
+    "success": true
+  }
+]

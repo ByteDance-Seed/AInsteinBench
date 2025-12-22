@@ -1,0 +1,47 @@
+{
+  "question_id": "ET_ADMConstraints_InitSymBound",
+  "question_type": "einstein_toolkit",
+  "description": "Implement symmetry boundary initialization for ADM Constraints thorn",
+  "difficulty": "medium",
+  "content": {
+    "thorn_name": "EinsteinAnalysis/ADMConstraints",
+    "src_filename": "InitSymBound.F",
+    "interface": "implements: ADMConstraints\n\nINHERITS: grid einstein boundary\n\nPUBLIC:\n\nCCTK_REAL hamiltonian TYPE=GF\n{\n  ham\n} \"ADM Hamiltonian constraint\"\n\nCCTK_REAL momentum TYPE=GF\n{\n  momx, momy, momz\n} \"ADM momentum constraints\"",
+    "schedule": "schedule ADMConstraints_InitSymBound at CCTK_WRAGH\n{\n  LANG: Fortran\n  OPTIONS: Global\n} \"Register GF symmetries\"",
+    "param": "shares: grid\n\nEXTENDS CCTK_INT symmetry_xn\nEXTENDS CCTK_INT symmetry_yn\nEXTENDS CCTK_INT symmetry_zn",
+    "configuration": "# Empty configuration file",
+    "context": "This thorn calculates the ADM constraints for the Einstein equations. The symmetry boundaries need to be properly initialized for the constraint variables.",
+    "combined_doc_context": "ADM (Arnowitt-Deser-Misner) formulation splits spacetime into space and time. The Hamiltonian constraint ensures energy conservation, while momentum constraints ensure momentum conservation. Symmetry boundaries are essential for numerical stability."
+  },
+  "environment": {
+    "env_type": "docker",
+    "docker_image": "rynge/einsteintoolkit",
+    "working_directory": "/opt/Cactus",
+    "setup_commands": [
+      "cp ThornList /opt/Cactus/configs/sim/ThornList",
+      "chmod +x run_all_tests.sh",
+      "mkdir -p /opt/Cactus/log_files"
+    ]
+  },
+  "answer": {
+    "src_code": "#include \"cctk.h\"\n#include \"cctk_Arguments.h\"\n\n      subroutine ADMConstraints_InitSymBound(CCTK_ARGUMENTS)\n      \n      implicit none\n      DECLARE_CCTK_ARGUMENTS\n      DECLARE_CCTK_FUNCTIONS\n      \n      CCTK_INT ierr\n      \nc     Register symmetries for the Hamiltonian constraint\n      call SetCartSymVN(ierr, cctkGH, (/-1,-1,-1/), 'ADMConstraints::ham')\n      \nc     Register symmetries for the momentum constraints\n      call SetCartSymVN(ierr, cctkGH, (/-1,-1,-1/), 'ADMConstraints::momx')\n      call SetCartSymVN(ierr, cctkGH, (/-1,-1,-1/), 'ADMConstraints::momy')\n      call SetCartSymVN(ierr, cctkGH, (/-1,-1,-1/), 'ADMConstraints::momz')\n      \n      return\n      end subroutine ADMConstraints_InitSymBound"
+  },
+  "test": {
+    "test_names": [
+      "EinsteinAnalysis/ADMConstraints/test/test_hamiltonian",
+      "EinsteinAnalysis/ADMConstraints/test/test_momentum"
+    ],
+    "benchmark_base": "Cactus/arrangements",
+    "comparison_method": "numerical_tolerance"
+  },
+  "scoring_config": {
+    "build_points": 40,
+    "test_run_points": 10,
+    "test_accuracy_points": 50,
+    "tolerances": {
+      "rtol": 1e-6,
+      "atol": 1e-12
+    }
+  }
+}
+

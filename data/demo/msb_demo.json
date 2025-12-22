@@ -1,0 +1,54 @@
+{
+  "question_id": "MSB_AMReX_pr1234",
+  "question_type": "multi_swe_bench",
+  "description": "Fix boundary condition bug in AMReX Fortran interface",
+  "difficulty": "medium",
+  "content": {
+    "org": "AMReX-Codes",
+    "repo": "amrex",
+    "pr_number": 1234,
+    "issue_title": "Incorrect boundary conditions in Fortran interface",
+    "issue_body": "The Fortran interface for setting boundary conditions does not properly handle periodic boundaries. This causes incorrect results in simulations using periodic domains.\n\nSteps to reproduce:\n1. Set up a simulation with periodic boundaries\n2. Call the Fortran BC routine\n3. Observe incorrect values at boundaries\n\nExpected: Values should wrap around correctly\nActual: Values are zeroed out",
+    "base_commit": "abc123def456",
+    "resolved_issues": [
+      {
+        "number": 1230,
+        "title": "Periodic BC issue",
+        "url": "https://github.com/AMReX-Codes/amrex/issues/1230"
+      }
+    ],
+    "commits": [
+      {
+        "sha": "def789",
+        "message": "Fix periodic BC in Fortran interface"
+      }
+    ],
+    "diff_url": "https://github.com/AMReX-Codes/amrex/pull/1234.diff",
+    "patch_url": "https://github.com/AMReX-Codes/amrex/pull/1234.patch"
+  },
+  "environment": {
+    "env_type": "docker",
+    "docker_image": "msb/amrex_codes_amrex_pr1234",
+    "working_directory": "/testbed",
+    "needs_build": true,
+    "base_image": "ubuntu:20.04",
+    "install_commands": [
+      "apt-get update",
+      "apt-get install -y build-essential gfortran cmake",
+      "cd /testbed && cmake . && make"
+    ]
+  },
+  "answer": {
+    "fix_patch": "diff --git a/Src/F_Interfaces/AMReX_bc_mod.F90 b/Src/F_Interfaces/AMReX_bc_mod.F90\nindex abc123..def456 100644\n--- a/Src/F_Interfaces/AMReX_bc_mod.F90\n+++ b/Src/F_Interfaces/AMReX_bc_mod.F90\n@@ -45,7 +45,7 @@ subroutine amrex_bc_set_periodic(bc, dim, is_periodic)\n     integer, intent(in) :: dim\n     logical, intent(in) :: is_periodic\n     \n-    if (is_periodic) then\n+    if (is_periodic .and. dim >= 0 .and. dim < 3) then\n         bc%bc_type(dim) = BC_PERIODIC\n     end if\n end subroutine"
+  },
+  "test": {
+    "test_patch": "diff --git a/Tests/LinearSolvers/Periodic/test_periodic_bc.F90 b/Tests/LinearSolvers/Periodic/test_periodic_bc.F90\nnew file mode 100644\nindex 000000..abc123\n--- /dev/null\n+++ b/Tests/LinearSolvers/Periodic/test_periodic_bc.F90\n@@ -0,0 +1,50 @@\n+program test_periodic_bc\n+  use amrex_bc_module\n+  implicit none\n+  \n+  type(amrex_bc_type) :: bc\n+  logical :: success\n+  \n+  ! Test periodic BC setting\n+  call amrex_bc_init(bc)\n+  call amrex_bc_set_periodic(bc, 0, .true.)\n+  call amrex_bc_set_periodic(bc, 1, .true.)\n+  \n+  ! Verify\n+  success = bc%bc_type(0) == BC_PERIODIC\n+  if (.not. success) then\n+    print *, 'FAILED: BC not set to periodic in dimension 0'\n+    stop 1\n+  end if\n+  \n+  print *, 'PASSED: All tests passed'\n+end program",
+    "test_command": "cd /testbed && make test_periodic_bc && ./test_periodic_bc",
+    "pass_criteria": "all_tests_pass"
+  },
+  "scoring_config": {
+    "scoring_method": "binary",
+    "resolve_points": 100
+  }
+}
+

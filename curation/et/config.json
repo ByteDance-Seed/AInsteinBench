@@ -1,0 +1,80 @@
+{
+  "api": {
+    "base_url": "${API_BASE_URL}",
+    "api_version": "2024-03-01-preview",
+    "model_name": "gcp-claude4-sonnet",
+    "api_key_env_var": "SEED_LLM_API_KEY",
+    "max_tokens": 16384,
+    "temperature": 0.1,
+    "timeout": 300,
+    "retry_attempts": 3
+  },
+  
+  "evaluation": {
+    "default_workers": 4,
+    "max_workers": 8,
+    "timeout": {
+      "build": 600,
+      "test": 1200,
+      "setup": 30
+    }
+  },
+  
+  "paths": {
+    "data_dir": "data",
+    "questions_dir": "data/questions",
+    "benchmarks_dir": "data/benchmarks",
+    "results_dir": "results",
+    "temp_dir": "temp",
+    "logs_dir": "logs"
+  },
+  
+  "et": {
+    "docker": {
+      "image_name": "rynge/einsteintoolkit",
+      "working_directory": "/opt/Cactus",
+      "container_prefix": "scicobench_et"
+    },
+    "scoring": {
+      "build_points": 40,
+      "test_run_points": 10,
+      "test_accuracy_points": 50,
+      "total_points": 100
+    },
+    "tolerances": {
+      "rtol": 1e-6,
+      "atol": 1e-12
+    },
+    "paths": {
+      "thorn_to_tests_file": "thorn_to_tests.txt",
+      "benchmark_base": "Cactus/arrangements"
+    }
+  },
+  
+  "msb": {
+    "docker": {
+      "container_prefix": "scicobench_msb",
+      "force_build": false
+    },
+    "scoring": {
+      "resolve_points": 100
+    },
+    "paths": {
+      "repo_dir": "data/repos",
+      "workdir": "data/workdir"
+    },
+    "options": {
+      "need_clone": false,
+      "clear_env": true,
+      "stop_on_error": true
+    }
+  },
+  
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(levelname)s - %(message)s",
+    "file_enabled": true,
+    "console_enabled": true,
+    "worker_prefix_enabled": true
+  }
+}

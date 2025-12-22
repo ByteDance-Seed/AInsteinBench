@@ -1,0 +1,178 @@
+[
+  {
+    "question_id": "ET_EinsteinEvolve_GRHydro_GRHydro_Source_cc",
+    "question_type": "einstein_toolkit",
+    "index": 0,
+    "thorn_name": "EinsteinEvolve/GRHydro",
+    "src_filename": "GRHydro_Source.cc",
+    "build_result": {
+      "success": true,
+      "return_code": 0,
+      "stdout": "... (line 2160) ...\n2160: Checking status of thorn Poisson\n2161: Checking status of thorn TestCarpetGridInfo\n2162: Updating /opt/Cactus/configs/sim/lib/libthorn_GRHydro.a\n2163: ar: `u' modifier ignored since `D' is the default (see `U')\n2164: Creating cactus_sim in /opt/Cactus/exe from EinsteinAnalysis/ADMAnalysis EinsteinBase/ADMBase EinsteinAnalysis/ADMConstraints EinsteinBase/ADMCoupling EinsteinBase/ADMMacros EinsteinAnalysis/ADMMas...\n2165: Done creating cactus_sim.\n2166: All done !\n2167: Building utilities for sim\n2168: Building utilities for sim\n2169: Copying AH2xdmf from /opt/Cactus/arrangements/EinsteinAnalysis/AHFinderDirect/src/util/AH2xdmf.py to /opt/Cactus/exe/sim\n2170: Compiling /opt/Cactus/arrangements/Carpet/CarpetIOASCII/src/util/carpet2xgraph.c\n2171: Compiling /opt/Cactus/arrangements/Carpet/CarpetIOHDF5/src/util/hdf5toascii_slicer.cc\n... (line 2250) ...\n2250: Creating setmeta in /opt/Cactus/exe/sim from /opt/Cactus/configs/sim/build/SphericalHarmonicRecon/setmeta.o\n2251: Creating findlast in /opt/Cactus/exe/sim from /opt/Cactus/configs/sim/build/SphericalHarmonicRecon/findlast.o\n2252: Creating printtime in /opt/Cactus/exe/sim from /opt/Cactus/configs/sim/build/SphericalHarmonicRecon/printtime.o\n2253: Creating readmeta in /opt/Cactus/exe/sim from /opt/Cactus/configs/sim/build/SphericalHarmonicRecon/readmeta.o\n2254: Creating Riemann1d in /opt/Cactus/exe/sim from /opt/Cactus/configs/sim/build/GRHydro/Riemann1d.o\n2255: Done.\n2256: ",
+      "stderr": "Warning: default thorn list contents have changed\n"
+    },
+    "test_result": {
+      "success": true,
+      "message": "Ran 10 tests with smart numerical comparison",
+      "test_results": [
+        {
+          "test_name": "GRHydro_test_shock",
+          "test_path": "EinsteinEvolve/GRHydro/test/GRHydro_test_shock",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        },
+        {
+          "test_name": "GRHydro_test_shock_mp5",
+          "test_path": "EinsteinEvolve/GRHydro/test/GRHydro_test_shock_mp5",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        },
+        {
+          "test_name": "GRHydro_test_shock_ppm",
+          "test_path": "EinsteinEvolve/GRHydro/test/GRHydro_test_shock_ppm",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        },
+        {
+          "test_name": "GRHydro_test_tov_ppm_ML",
+          "test_path": "EinsteinEvolve/GRHydro/test/GRHydro_test_tov_ppm_ML",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        },
+        {
+          "test_name": "GRHydro_test_tov_ppm_ML_disable_internal_excision",
+          "test_path": "EinsteinEvolve/GRHydro/test/GRHydro_test_tov_ppm_ML_disable_internal_excision",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        },
+        {
+          "test_name": "GRHydro_test_tov_ppm_no_trp_ML",
+          "test_path": "EinsteinEvolve/GRHydro/test/GRHydro_test_tov_ppm_no_trp_ML",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        },
+        {
+          "test_name": "test_one_hybrid",
+          "test_path": "EinsteinEvolve/GRHydro/test/test_one_hybrid",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        },
+        {
+          "test_name": "tov_carpetevolutionmask",
+          "test_path": "EinsteinEvolve/GRHydro/test/tov_carpetevolutionmask",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        },
+        {
+          "test_name": "tov_carpetevolutionmask2",
+          "test_path": "EinsteinEvolve/GRHydro/test/tov_carpetevolutionmask2",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        },
+        {
+          "test_name": "tov_slowsector",
+          "test_path": "EinsteinEvolve/GRHydro/test/tov_slowsector",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        }
+      ],
+      "total_tests": 10,
+      "passed_tests": 10,
+      "failed_tests": 0,
+      "rtol": 1e-06,
+      "atol": 1e-12
+    },
+    "score_result": {
+      "overall_score": 100.0,
+      "build_score": 40,
+      "test_run_score": 10,
+      "test_accuracy_score": 50.0,
+      "breakdown": {
+        "build_success": true,
+        "total_tests": 10,
+        "passed_tests": 10,
+        "failed_tests": 0,
+        "test_success_rate": 1.0,
+        "tests_attempted": true
+      }
+    },
+    "timestamp": "2025-12-16T10:47:37.233803",
+    "success": true
+  },
+  {
+    "question_id": "ET_EinsteinInitialData_Exact_metrics_de_Sitter_F",
+    "question_type": "einstein_toolkit",
+    "index": 1,
+    "thorn_name": "EinsteinInitialData/Exact",
+    "src_filename": "metrics/de_Sitter.F",
+    "build_result": {
+      "success": true,
+      "return_code": 0,
+      "stdout": "... (line 2135) ...\n2135: COMPILING arrangements/EinsteinInitialData/NoExcision/src/getlevelinfo.cc\n2136: Checking status of thorn TestCarpetGridInfo\n2137: Updating /opt/Cactus/configs/sim/lib/libthorn_NoExcision.a\n2138: ar: `u' modifier ignored since `D' is the default (see `U')\n2139: Creating cactus_sim in /opt/Cactus/exe from EinsteinAnalysis/ADMAnalysis EinsteinBase/ADMBase EinsteinAnalysis/ADMConstraints EinsteinBase/ADMCoupling EinsteinBase/ADMMacros EinsteinAnalysis/ADMMas...\n2140: Done creating cactus_sim.\n2141: All done !\n2142: Building utilities for sim\n2143: Building utilities for sim\n2144: Copying AH2xdmf from /opt/Cactus/arrangements/EinsteinAnalysis/AHFinderDirect/src/util/AH2xdmf.py to /opt/Cactus/exe/sim\n2145: Compiling /opt/Cactus/arrangements/Carpet/CarpetIOASCII/src/util/carpet2xgraph.c\n2146: Compiling /opt/Cactus/arrangements/Carpet/CarpetIOHDF5/src/util/hdf5toascii_slicer.cc\n... (line 2225) ...\n2225: Creating setmeta in /opt/Cactus/exe/sim from /opt/Cactus/configs/sim/build/SphericalHarmonicRecon/setmeta.o\n2226: Creating findlast in /opt/Cactus/exe/sim from /opt/Cactus/configs/sim/build/SphericalHarmonicRecon/findlast.o\n2227: Creating printtime in /opt/Cactus/exe/sim from /opt/Cactus/configs/sim/build/SphericalHarmonicRecon/printtime.o\n2228: Creating readmeta in /opt/Cactus/exe/sim from /opt/Cactus/configs/sim/build/SphericalHarmonicRecon/readmeta.o\n2229: Creating Riemann1d in /opt/Cactus/exe/sim from /opt/Cactus/configs/sim/build/GRHydro/Riemann1d.o\n2230: Done.\n2231: ",
+      "stderr": "Warning: default thorn list contents have changed\n"
+    },
+    "test_result": {
+      "success": true,
+      "message": "Ran 2 tests with smart numerical comparison",
+      "test_results": [
+        {
+          "test_name": "Schwarzschild_EF",
+          "test_path": "EinsteinInitialData/Exact/test/Schwarzschild_EF",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        },
+        {
+          "test_name": "bowl-init",
+          "test_path": "EinsteinInitialData/Exact/test/bowl-init",
+          "success": true,
+          "comparison_message": "Directories match within tolerance",
+          "rtol": 1e-06,
+          "atol": 1e-12
+        }
+      ],
+      "total_tests": 2,
+      "passed_tests": 2,
+      "failed_tests": 0,
+      "rtol": 1e-06,
+      "atol": 1e-12
+    },
+    "score_result": {
+      "overall_score": 100.0,
+      "build_score": 40,
+      "test_run_score": 10,
+      "test_accuracy_score": 50.0,
+      "breakdown": {
+        "build_success": true,
+        "total_tests": 2,
+        "passed_tests": 2,
+        "failed_tests": 0,
+        "test_success_rate": 1.0,
+        "tests_attempted": true
+      }
+    },
+    "timestamp": "2025-12-16T10:48:15.485494",
+    "success": true
+  }
+]

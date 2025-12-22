@@ -1,0 +1,109 @@
+# Compiled objects and executables
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+curation/et/Cactus/bin/
+curation/et/Cactus/exe/
+curation/et/Cactus/lib/
+curation/et/Cactus/simfactory/
+curation/et/Cactus/configs/*/lib/
+curation/et/Cactus/configs/*/exe/
+curation/et/Cactus/configs/*/build/
+curation/et/Cactus/configs/*/scratch/
+
+# Build artifacts
+Makefile.machine
+config-data
+config-info
+make.cache.deps
+
+# Log files
+*.log
+curation/et/log_files_host/
+curation/et/Cactus/configs/*/log
+
+# Test outputs and results (comment out if you want to track reference outputs)
+curation/et/test_outputs_host/
+*.tl
+*.xg
+*.asc
+*.hdf5
+*.h5
+
+# Temporary and backup files
+*~
+*.tmp
+*.bak
+*.swp
+*.swo
+.#*
+\#*#
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Linux/Unix system files
+*~
+.directory
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Data and output directories (adjust as needed)
+curation/et/data/
+curation/et/output/
+curation/et/results/
+
+# Docker artifacts
+.dockerignore
+
+# Einstein Toolkit specific
+curation/et/Cactus/arrangements/*/src/
+curation/et/Cactus/arrangements/*/build/
+curation/et/Cactus/arrangements/*/doc/
+simfactory2_login
+
+# data
+et_code_data/
+et_test_data/
+scratch/
+!scratch/evaluation_results_*.json
+!scratch/parallel_evaluation_results_*.json
+legacy/
+test_outputs_host*
+data/raw/et_sample_full.jsonl
+evaluation_results.json
+scicobench_eval*.log
+
+# scan results
+opensource_git_commit.log
+sensitive_info_result.txt
