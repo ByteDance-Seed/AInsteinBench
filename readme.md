@@ -73,39 +73,6 @@ Prepare the questions and answers in the required format. For the example questi
 **Generated Patch Format**
 
 
-The AI-generated answers should follow the same format as the reference answers. For EinsteinToolkit type questions, the answer should be one file of C/C++/Fortran code. For Multi-SWE-bench type questions, the answer should be a patch file. As an example, the reference answer to the question `MSB_pyscf_pyscf_pr2373` is:
-
-```
-diff --git a/pyscf/tdscf/rhf.py b/pyscf/tdscf/rhf.py
-index b1b680b69f..d2cb63e086 100644
---- a/pyscf/tdscf/rhf.py
-+++ b/pyscf/tdscf/rhf.py
-@@ -530,16 +530,20 @@ def _charge_center(mol):
-     return numpy.einsum('z,zr->r', charges, coords)/charges.sum()
- 
- def _contract_multipole(tdobj, ints, hermi=True, xy=None):
-+    '''ints is the integral tensor of a spin-independent operator'''
-     if xy is None: xy = tdobj.xy
-+    nstates = len(xy)
-+    pol_shape = ints.shape[:-2]
-+    nao = ints.shape[-1]
-+
-+    if not tdobj.singlet:
-+        return numpy.zeros((nstates,) + pol_shape)
-+
-     mo_coeff = tdobj._scf.mo_coeff
-     mo_occ = tdobj._scf.mo_occ
-     orbo = mo_coeff[:,mo_occ==2]
-     orbv = mo_coeff[:,mo_occ==0]
- 
--    nstates = len(xy)
--    pol_shape = ints.shape[:-2]
--    nao = ints.shape[-1]
--
-     #Incompatible to old numpy version
-     #ints = numpy.einsum('...pq,pi,qj->...ij', ints, orbo.conj(), orbv)
-     ints = lib.einsum('xpq,pi,qj->xij', ints.reshape(-1,nao,nao), orbo.conj(), orbv)
-```
 
 
 ####  Run Evaluations
