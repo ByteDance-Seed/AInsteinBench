@@ -15,6 +15,7 @@ AInsteinBench is a benchmark for evaluating the capabilities of AI agents in sol
 ```bash
 # install multi-swe-bench
 git clone https://github.com/multi-swe-bench/multi-swe-bench.git && cd multi-swe-bench && make install
+# the docker images for the questions are available upon request
 ```
 
 </details>
@@ -32,6 +33,8 @@ chmod a+x GetComponents
 # the ADMConstraints Thorn are outdated but used in the docker, get it by
 git clone https://bitbucket.org/einsteintoolkit/einsteinanalysis.git
 cp -r einsteinanalysis/ADMConstraints .
+# prepare the docker environment
+docker pull rynge/einsteintoolkit
 ```
 
 
@@ -39,19 +42,56 @@ cp -r einsteinanalysis/ADMConstraints .
 
 ### Evaluate Questions
 
+Prepare the questions and answers in the required format. For the example questions (in `data/questions`) provided this repository, and the reference answers (in `data/answers`) provided by the extraction script `scripts/extract_answers.py`, run:
+
 ```bash
 # Evaluate Einstein Toolkit questions
 python3 evaluate_questions.py \
     --questions data/questions/et_converted.jsonl \
     --answers data/answers \
-    --output data/eval/et_results.json
+    --output data/eval/et_eval.json
 
 # Evaluate Multi-SWE-bench questions
 python3 evaluate_questions.py \
     --questions data/questions/msb_converted.jsonl \
     --answers data/answers \
-    --output data/eval/msb_results.json
+    --output data/eval/msb_eval.json
 ```
+
+The AI-generated answers should follow the same format as the reference answers. For EinsteinToolkit type questions, the answer should be one file of C/C++/Fortran code. For Multi-SWE-bench type questions, the answer should be a patch file. As an example, the reference answer to the question `MSB_pyscf_pyscf_pr2373` is:
+
+```
+diff --git a/pyscf/tdscf/rhf.py b/pyscf/tdscf/rhf.py
+index b1b680b69f..d2cb63e086 100644
+--- a/pyscf/tdscf/rhf.py
++++ b/pyscf/tdscf/rhf.py
+@@ -530,16 +530,20 @@ def _charge_center(mol):
+     return numpy.einsum('z,zr->r', charges, coords)/charges.sum()
+ 
+ def _contract_multipole(tdobj, ints, hermi=True, xy=None):
++    '''ints is the integral tensor of a spin-independent operator'''
+     if xy is None: xy = tdobj.xy
++    nstates = len(xy)
++    pol_shape = ints.shape[:-2]
++    nao = ints.shape[-1]
++
++    if not tdobj.singlet:
++        return numpy.zeros((nstates,) + pol_shape)
++
+     mo_coeff = tdobj._scf.mo_coeff
+     mo_occ = tdobj._scf.mo_occ
+     orbo = mo_coeff[:,mo_occ==2]
+     orbv = mo_coeff[:,mo_occ==0]
+ 
+-    nstates = len(xy)
+-    pol_shape = ints.shape[:-2]
+-    nao = ints.shape[-1]
+-
+     #Incompatible to old numpy version
+     #ints = numpy.einsum('...pq,pi,qj->...ij', ints, orbo.conj(), orbv)
+     ints = lib.einsum('xpq,pi,qj->xij', ints.reshape(-1,nao,nao), orbo.conj(), orbv)
+```
+The answer filename should follow the corresponding `"question_id"`.
 
 ### Convert Raw Data to AInsteinBench Question Format
 
@@ -73,7 +113,7 @@ python3 scripts/convert_msb_to_unified.py \
 ```
 AInsteinBench/
 ├── evaluate_questions.py          # Unified evaluator 
-├── scicobench/
+├── ainsteinbench/
 │   ├── question.py                # Question class
 │   └── utils/                     # Utility modules
 ├── curation/
