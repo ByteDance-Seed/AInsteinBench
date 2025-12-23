@@ -14,7 +14,7 @@ python data_parser/ET_code_ds_add_context.py
 python data_parser/ET_code_ds_add_docs.py
 ```
 
-This would define 3k+ questions. However, not all questions are testable, and even less questions are physically meaningful. See `SciCoBench/curation/et/test_parser` and `SciCoBench/curation/et/tol_test` for how we verify the questions. See our paper and `SciCoBench/curation/et/*_example_check` for how we check the questions of physical relevance.
+This would define 3k+ questions. However, not all questions are testable, and even less questions are physically meaningful. See `curation/et/test_parser` and `curation/et/tol_test` for how we verify the questions. See our paper and `curation/et/*_example_check` for how we check the questions of physical relevance.
 
 ## multi-swe-bench
 
@@ -35,5 +35,5 @@ Available parsers: ['qiskit', 'pyscf', 'rdkit', 'openmm', 'amrexcodes']
 
 This would list all the available parsers.
 
-To add a new parser, add a new module with `parse_log` method into `curation/msb/NewRepo/`. See `SciCoBench/curation/msb/qiskit/qiskit.py` for an example.
+To add a new parser, add a new module with `parse_log` method into `curation/msb/NewRepo/`. See `curation/msb/qiskit/qiskit.py` for an example.
 

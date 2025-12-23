@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
-SciCoBench Unified Evaluator
+AInsteinBench Unified Evaluator
 
-This script evaluates questions from the unified format by routing them
-to appropriate evaluators based on question type.
+This script evaluates questions from the AInsteinBench dataset 
 """
 
 import os
@@ -21,7 +20,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'curation', 'et'))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'curation', 'msb'))
 
-from scicobench.question import Question
+from ainsteinbench.question import Question
 
 # Import ET evaluator components
 try:
@@ -46,7 +45,7 @@ except ImportError as e:
 
 
 class UnifiedEvaluator:
-    """Main unified evaluator for SciCoBench questions"""
+    """Main unified evaluator for AInsteinBench questions"""
     
     def __init__(self, questions_file: str, answers_dir: str, config_file: Optional[str] = None):
         """
@@ -74,7 +73,7 @@ class UnifiedEvaluator:
         """Setup logging configuration"""
         os.makedirs(output_dir, exist_ok=True)
         
-        log_filename = f"scicobench_eval_{datetime.now().strftime('%Y%m%d_%H%M%S')}.log"
+        log_filename = f"ainsteinbench_eval_{datetime.now().strftime('%Y%m%d_%H%M%S')}.log"
         log_filepath = os.path.join(output_dir, log_filename)
         
         logging.basicConfig(
@@ -468,7 +467,7 @@ class UnifiedEvaluator:
 def main():
     """Main entry point"""
     parser = argparse.ArgumentParser(
-        description='SciCoBench Unified Evaluator'
+        description='AInsteinBench Unified Evaluator'
     )
     
     parser.add_argument(

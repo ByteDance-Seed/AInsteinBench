@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Convert Multi-SWE-bench dataset to SciCoBench unified format
+Convert Multi-SWE-bench dataset to AInsteinBench unified format
 
 This script converts MSB dataset entries (from local JSONL files)
-to the unified SciCoBench question format.
+to the unified AInsteinBench question format.
 """
 
 import sys
@@ -16,7 +16,7 @@ from typing import Dict, Any, List, Optional
 # Add parent directory to path
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
-from scicobench.question import Question
+from ainsteinbench.question import Question
 
 
 def convert_msb_entry_to_question(
@@ -223,7 +223,7 @@ def convert_msb_dataset_from_jsonl(
 def main():
     """Main function"""
     parser = argparse.ArgumentParser(
-        description='Convert Multi-SWE-bench dataset to SciCoBench unified format'
+        description='Convert Multi-SWE-bench dataset to AInsteinBench unified format'
     )
     
     parser.add_argument(

@@ -4,7 +4,7 @@ Unit tests for the Question class
 
 import pytest
 import json
-from scicobench.question import Question
+from ainsteinbench.question import Question
 
 
 class TestQuestionBasic:

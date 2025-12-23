@@ -1,5 +1,5 @@
 """
-Question class for SciCoBench unified format
+Question class for AInsteinBench unified format
 
 This module provides the Question class which represents a unified question
 format that can accommodate different types of scientific computing tasks.
@@ -11,7 +11,7 @@ import json
 
 class Question:
     """
-    Represents a question in SciCoBench unified format.
+    Represents a question in AInsteinBench unified format.
     
     A Question contains all information needed to evaluate an LLM's ability
     to solve a scientific computing task, including:

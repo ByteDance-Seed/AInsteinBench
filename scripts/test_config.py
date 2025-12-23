@@ -12,7 +12,7 @@ from pathlib import Path
 # Add parent directory to path
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
-from scicobench.config import ConfigManager, load_config
+from ainsteinbench.config import ConfigManager, load_config
 
 
 def test_load_valid_config():

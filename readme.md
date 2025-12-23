@@ -53,12 +53,12 @@ python3 evaluate_questions.py \
     --output data/eval/msb_results.json
 ```
 
-### Convert Raw Data to SciCoBench Question Format
+### Convert Raw Data to AInsteinBench Question Format
 
 ```bash
 # Convert Einstein Toolkit dataset 
 python3 scripts/convert_et_to_unified.py \
-  --input data/raw/et_dataset.jsonl \
+  --source local  --input data/raw/et_dataset.jsonl \
   --output data/questions/et_questions.jsonl \
   --thorn-to-tests curation/et/thorn_to_tests.txt
 
@@ -71,7 +71,7 @@ python3 scripts/convert_msb_to_unified.py \
 ## Repository Structure
 
 ```
-SciCoBench/
+AInsteinBench/
 ├── evaluate_questions.py          # Unified evaluator 
 ├── scicobench/
 │   ├── question.py                # Question class

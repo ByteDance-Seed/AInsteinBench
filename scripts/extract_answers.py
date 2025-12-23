@@ -15,7 +15,7 @@ from pathlib import Path
 # Add parent directory to path
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
-from scicobench.question import Question
+from ainsteinbench.question import Question
 
 
 def extract_answers_from_jsonl(

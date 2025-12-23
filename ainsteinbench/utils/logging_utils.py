@@ -1,8 +1,8 @@
 """
-Logging utilities for SciCoBench
+Logging utilities for AInsteinBench
 
 This module provides utilities for setting up and managing logging
-across the SciCoBench evaluation system.
+across the AInsteinBench evaluation system.
 """
 
 import logging
@@ -36,7 +36,7 @@ def setup_logging(
     log_level = getattr(logging, level.upper(), logging.INFO)
     
     # Create logger
-    logger = logging.getLogger('scicobench')
+    logger = logging.getLogger('ainsteinbench')
     logger.setLevel(log_level)
     
     # Clear any existing handlers
@@ -57,7 +57,7 @@ def setup_logging(
         if log_file is None:
             # Auto-generate log file name with timestamp
             timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
-            log_file = f"logs/scicobench_{timestamp}.log"
+            log_file = f"logs/ainsteinbench_{timestamp}.log"
         
         # Ensure log directory exists
         log_path = Path(log_file)
@@ -76,14 +76,14 @@ def get_logger(name: Optional[str] = None) -> logging.Logger:
     Get a logger instance.
     
     Args:
-        name: Logger name (None for root scicobench logger)
+        name: Logger name (None for root ainsteinbench logger)
         
     Returns:
         Logger instance
     """
     if name:
-        return logging.getLogger(f'scicobench.{name}')
-    return logging.getLogger('scicobench')
+        return logging.getLogger(f'ainsteinbench.{name}')
+    return logging.getLogger('ainsteinbench')
 
 
 class WorkerLogger:
@@ -161,7 +161,7 @@ def setup_logging_from_config(config_manager) -> logging.Logger:
     if file_enabled:
         logs_dir = config_manager.get('paths.logs_dir', 'logs')
         timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
-        log_file = f"{logs_dir}/scicobench_{timestamp}.log"
+        log_file = f"{logs_dir}/ainsteinbench_{timestamp}.log"
     
     return setup_logging(
         level=level,

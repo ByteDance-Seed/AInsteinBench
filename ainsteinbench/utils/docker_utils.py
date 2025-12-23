@@ -1,5 +1,5 @@
 """
-Docker utilities for SciCoBench
+Docker utilities for AInsteinBench
 
 This module provides utilities for managing Docker containers used in evaluation.
 """
@@ -51,7 +51,7 @@ class DockerManager:
         self.working_dir = working_dir
         self.worker_id = worker_id
         self.container_running = False
-        self.logger = logging.getLogger('scicobench.docker')
+        self.logger = logging.getLogger('ainsteinbench.docker')
     
     def _log(self, message: str, level: str = "info"):
         """Log message with optional worker prefix."""

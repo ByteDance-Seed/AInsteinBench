@@ -1,5 +1,5 @@
 """
-Environment management for SciCoBench
+Environment management for AInsteinBench
 
 This module provides classes for setting up and managing evaluation environments.
 """
@@ -44,7 +44,7 @@ class Environment:
         self.config = config_manager
         self.worker_id = worker_id
         self.docker_manager = None
-        self.logger = logging.getLogger('scicobench.environment')
+        self.logger = logging.getLogger('ainsteinbench.environment')
         self._setup_complete = False
     
     def _log(self, message: str, level: str = "info"):
@@ -109,8 +109,8 @@ class Environment:
         """
         question_id = self.question.question_id.replace('/', '_').replace(' ', '_')
         if self.worker_id is not None:
-            return f"scicobench_{question_id}_worker_{self.worker_id}"
-        return f"scicobench_{question_id}"
+            return f"ainsteinbench_{question_id}_worker_{self.worker_id}"
+        return f"ainsteinbench_{question_id}"
     
     def _type_specific_setup(self) -> bool:
         """

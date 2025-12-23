@@ -7,7 +7,7 @@ import json
 import os
 import tempfile
 from pathlib import Path
-from scicobench.config import ConfigManager, load_config
+from ainsteinbench.config import ConfigManager, load_config
 
 
 class TestConfigManagerBasic:

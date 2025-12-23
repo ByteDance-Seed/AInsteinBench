@@ -5,7 +5,7 @@ Einstein Toolkit specific environment setup
 import os
 from typing import Optional
 
-from scicobench.environment import Environment
+from ainsteinbench.environment import Environment
 
 
 class ETEnvironment(Environment):

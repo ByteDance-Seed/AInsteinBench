@@ -1,5 +1,5 @@
 """
-Configuration management for SciCoBench
+Configuration management for AInsteinBench
 
 This module provides the ConfigManager class for loading and managing
 configuration from JSON files.

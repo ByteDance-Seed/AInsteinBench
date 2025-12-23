@@ -9,7 +9,7 @@ import os
 # Add parent directory to path
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
-from scicobench.question import Question
+from ainsteinbench.question import Question
 import json
 
 
@@ -74,7 +74,7 @@ def test_sample_question(filepath):
 def main():
     """Main function"""
     print("\n" + "="*60)
-    print("SciCoBench Question Class Test")
+    print("AInsteinBench Question Class Test")
     print("="*60)
     
     # Get sample questions directory

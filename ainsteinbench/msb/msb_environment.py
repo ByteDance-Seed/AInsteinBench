@@ -6,7 +6,7 @@ import os
 import tempfile
 from typing import Optional
 
-from scicobench.environment import Environment
+from ainsteinbench.environment import Environment
 
 
 class MSBEnvironment(Environment):

@@ -9,7 +9,7 @@ import os
 # Add parent directory to path
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
-from scicobench.utils.docker_utils import DockerManager
+from ainsteinbench.utils.docker_utils import DockerManager
 
 
 def test_docker_manager_creation():
@@ -65,7 +65,7 @@ def test_environment_import():
     print("Test: Import Environment... ", end='')
     
     try:
-        from scicobench.environment import Environment
+        from ainsteinbench.environment import Environment
         assert Environment is not None
         print("✅ PASS")
         return True
@@ -79,9 +79,9 @@ def test_environment_creation():
     print("Test: Create Environment... ", end='')
     
     try:
-        from scicobench.environment import Environment
-        from scicobench.question import Question
-        from scicobench.config import ConfigManager
+        from ainsteinbench.environment import Environment
+        from ainsteinbench.question import Question
+        from ainsteinbench.config import ConfigManager
         import tempfile
         import json
         
