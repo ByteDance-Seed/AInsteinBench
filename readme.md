@@ -45,6 +45,24 @@ docker pull rynge/einsteintoolkit
 
 #### Docker Container
 
+All evaluations in AInsteinBench are executed inside pre-built Docker containers to ensure environment consistency, reproducibility, and isolation across different scientific codebases.
+
+We pre-build and publish all required Docker images on Docker Hub for both supported question types:
+
+**Einstein Toolkit questions**
+
+Images contain a fully configured Einstein Toolkit environment, including the required thorns, build system, and test dependencies.
+
+**Multi-SWE-bench questions**
+
+Images correspond to specific repositories and pull requests (e.g., PySCF, AMReX), with the codebase, dependencies, and test harness pre-installed.
+
+Before running evaluation, users only need to pull the required images once:
+
+
+```bash
+docker pull <docker_image>
+```
 
 
 
