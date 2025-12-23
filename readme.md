@@ -40,9 +40,20 @@ docker pull rynge/einsteintoolkit
 
 </details>
 
-### Evaluate Questions
+### Evaluation
+
+
+#### Docker Container
+
+
+
+
 
 Prepare the questions and answers in the required format. For the example questions (in `data/questions`) provided this repository, and the reference answers (in `data/answers`) provided by the extraction script `scripts/extract_answers.py`, run:
+
+
+
+####  Run Evaluations
 
 ```bash
 # Evaluate Einstein Toolkit questions
