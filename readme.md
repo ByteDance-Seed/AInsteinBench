@@ -43,7 +43,7 @@ docker pull rynge/einsteintoolkit
 ### Evaluation
 
 
-#### Docker Container
+#### Docker setup
 
 All evaluations in AInsteinBench are executed inside pre-built Docker containers to ensure environment consistency, reproducibility, and isolation across different scientific codebases.
 
@@ -61,9 +61,19 @@ Before running evaluation, users only need to pull the required images once:
 
 
 ```bash
-docker pull <docker_image>
+# this may take a few minutes or hours depending on network, make sure you have 50GB+ free storage
+bash pull_images.sh --all
 ```
 
+You can also pull only the required images for the few questions you want to test in `data/questions` folder:
+
+```bash
+# extract the image names, this will be written to `sample_images.txt`
+python scripts/extract_dockerhub_images.py
+# pull only the sample images
+bash pull_images.sh --sample
+```
+Note that you can also specify the username for the images you want to pull by adding `--username <username>` to the command.
 
 #### Questions and Answers Preparation
 
@@ -94,7 +104,7 @@ python3 evaluate_questions.py \
 The answer filename should follow the corresponding `"question_id"`.
 
 ### Convert Raw Data to AInsteinBench Question Format
-
+If you have questions in the original multi-swe-bench format or Einstein Toolkit format, we provide several handy scripts converting them to the AInsteinBench question format.
 ```bash
 # Convert Einstein Toolkit dataset 
 python3 scripts/convert_et_to_unified.py \

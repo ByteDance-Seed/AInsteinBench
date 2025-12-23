@@ -107,3 +107,4 @@ ainsteinbench_eval*.log
 # scan results
 opensource_git_commit.log
 sensitive_info_result.txt
+sample_images.txt
