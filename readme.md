@@ -65,27 +65,13 @@ docker pull <docker_image>
 ```
 
 
-
+#### Questions and Answers Preparation
 
 Prepare the questions and answers in the required format. For the example questions (in `data/questions`) provided this repository, and the reference answers (in `data/answers`) provided by the extraction script `scripts/extract_answers.py`, run:
 
 
+**Generated Patch Format**
 
-####  Run Evaluations
-
-```bash
-# Evaluate Einstein Toolkit questions
-python3 evaluate_questions.py \
-    --questions data/questions/et_converted.jsonl \
-    --answers data/answers \
-    --output data/eval/et_eval.json
-
-# Evaluate Multi-SWE-bench questions
-python3 evaluate_questions.py \
-    --questions data/questions/msb_converted.jsonl \
-    --answers data/answers \
-    --output data/eval/msb_eval.json
-```
 
 The AI-generated answers should follow the same format as the reference answers. For EinsteinToolkit type questions, the answer should be one file of C/C++/Fortran code. For Multi-SWE-bench type questions, the answer should be a patch file. As an example, the reference answer to the question `MSB_pyscf_pyscf_pr2373` is:
 
@@ -120,6 +106,24 @@ index b1b680b69f..d2cb63e086 100644
      #ints = numpy.einsum('...pq,pi,qj->...ij', ints, orbo.conj(), orbv)
      ints = lib.einsum('xpq,pi,qj->xij', ints.reshape(-1,nao,nao), orbo.conj(), orbv)
 ```
+
+
+####  Run Evaluations
+
+```bash
+# Evaluate Einstein Toolkit questions
+python3 evaluate_questions.py \
+    --questions data/questions/et_converted.jsonl \
+    --answers data/answers \
+    --output data/eval/et_eval.json
+
+# Evaluate Multi-SWE-bench questions
+python3 evaluate_questions.py \
+    --questions data/questions/msb_converted.jsonl \
+    --answers data/answers \
+    --output data/eval/msb_eval.json
+```
+
 The answer filename should follow the corresponding `"question_id"`.
 
 ### Convert Raw Data to AInsteinBench Question Format
