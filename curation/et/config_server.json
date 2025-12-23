@@ -1,0 +1,106 @@
+{
+    "api": {
+      "base_url": "__masked_sensitive_info__",
+      "api_version": "__masked_sensitive_info__",
+      "model_name": "__masked_sensitive_info__",
+      "api_key_env_var": "__masked_sensitive_info__",
+      "max_tokens": 16384,
+      "timeout": 300,
+      "retry_attempts": 10,
+      "openai_client_retries": 0,
+      "connection_timeout": 30,
+      "read_timeout": 300,
+      "max_connections": 10,
+      "max_keepalive_connections": 5,
+      "base_retry_delay": 1.0,
+      "retry_delay_min": 15.0,
+      "retry_delay_max": 60.0,
+      "temperature": 0.1,
+      "workers_per_batch": 40, 
+      "batch_delay_seconds": 60
+    },
+    
+    "docker": {
+      "image_name": "rynge/einsteintoolkit",
+      "container_prefix": "ET_code_eval",
+      "working_directory": "/opt/Cactus",
+      "setup_timeout": 30,
+      "build_timeout": 600,
+      "test_timeout": 1200
+    },
+    
+    "dataset": {
+      "name": "xinshuo/ET_code_with_context_doc",
+      "split": "train",
+      "cache_dir": null,
+      "valid_thorns_file": "Cactus/configs/sim/ThornList",
+      "context_char_limit": 8000,
+      "doc_char_limit": 15000
+    },
+    
+    "prompt": {
+      "template_file": "prompt.txt",
+      "variables": {
+        "context_char_limit": 8000,
+        "doc_char_limit": 15000
+      }
+    },
+    
+    "evaluation": {
+      "scoring": {
+        "build_points": 40,
+        "test_run_points": 10,
+        "test_accuracy_points": 50,
+        "total_points": 100
+      },
+      "tolerances": {
+        "rtol": 1e-6,
+        "atol": 1e-12
+      },
+      "parallel": {
+        "default_workers": 4,
+        "max_workers": 8
+      }
+    },
+    
+    "paths": {
+      "base_directory": ".",
+      "output_directory": "results",
+      "test_outputs_base": "test_outputs_host",
+      "benchmark_base": "Cactus/arrangements",
+      "scratch_directory": "scratch",
+      "temp_directory": "temp_files",
+      "thorn_to_tests_file": "thorn_to_tests.txt",
+      "container_file_changes": [
+        ["Cactus/configs/sim/ThornList", "/opt/Cactus/configs/sim/ThornList"],
+        ["run_all_tests.sh", "/opt/Cactus/run_all_tests.sh"],
+        ["test_names.txt", "/opt/Cactus/test_names.txt"],
+        ["ADMConstraints", "/opt/Cactus/arrangements/EinsteinAnalysis/ADMConstraints"]
+      ]
+    },
+    
+    "final_upload": {
+      "upload_enabled": true,
+      "result_dataset_name": "xinshuo/ET_evaluated_GPT4o_20251006",
+      "private_dataset": false
+    },
+    
+    "logging": {
+      "level": "INFO",
+      "format": "%(asctime)s - %(levelname)s - %(message)s",
+      "log_api_calls": true,
+      "log_docker_commands": true,
+      "worker_prefix": "[Worker {worker_id}]",
+      "buildlog_keywords": ["Done", "error:"],
+      "line_truncation_n_char": 200,
+      "build_streaming_enabled": false,
+      "build_streaming_interval_sec": 15
+    },
+    
+    "limits": {
+      "max_examples": 100,
+      "min_score_filter": 0.0,
+      "output_top_n": null
+    }
+  }
+  
