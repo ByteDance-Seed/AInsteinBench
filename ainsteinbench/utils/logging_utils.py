@@ -4,7 +4,7 @@ Logging utilities for AInsteinBench
 This module provides utilities for setting up and managing logging
 across the AInsteinBench evaluation system.
 """
-# Copyright (c) 2024 Bytedance Ltd. and/or its affiliates
+# Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
 #  you may not use this file except in compliance with the License.

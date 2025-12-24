@@ -5,7 +5,7 @@ Convert Multi-SWE-bench dataset to AInsteinBench unified format
 This script converts MSB dataset entries (from local JSONL files)
 to the unified AInsteinBench question format.
 """
-# Copyright (c) 2024 Bytedance Ltd. and/or its affiliates
+# Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
 #  you may not use this file except in compliance with the License.

@@ -5,7 +5,7 @@ Extract reference answers from unified question files and save to data/answers/
 This script reads questions from data/questions/*.jsonl and extracts the
 reference answers, saving them to data/answers/ with appropriate file extensions.
 """
-# Copyright (c) 2024 Bytedance Ltd. and/or its affiliates
+# Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
 #  you may not use this file except in compliance with the License.
