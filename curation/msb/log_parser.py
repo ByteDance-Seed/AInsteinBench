@@ -80,8 +80,11 @@ class LogParser:
                     for attr_name in dir(module):
                         attr = getattr(module, attr_name)
                         if isinstance(attr, type) and hasattr(attr, 'parse_log'):
+                            # Skip the base Instance class itself
+                            if attr_name == 'Instance':
+                                continue
                             # Found a class with parse_log method
-                            # Instantiate it and store the parse_log method
+                            # Try to create a wrapper that can call parse_log
                             try:
                                 # Try to instantiate without arguments
                                 instance = attr()
@@ -89,12 +92,21 @@ class LogParser:
                                 print(f"Loaded parse_log from {repo_name}/{py_file.name}::{attr_name}")
                                 break  # Use the first class found
                             except TypeError:
-                                # If instantiation fails, try to use parse_log as static
-                                if callable(getattr(attr, 'parse_log', None)):
-                                    # Create a dummy instance just to get the method
-                                    self._parsers[repo_name.lower()] = lambda log, cls=attr: cls.parse_log(None, log)
-                                    print(f"Loaded parse_log (static) from {repo_name}/{py_file.name}::{attr_name}")
-                                    break
+                                # If instantiation fails, extract the parse_log as an unbound method
+                                # and create a wrapper that calls it
+                                parse_log_method = attr.parse_log
+                                def make_parser(method, cls_type):
+                                    def parser_wrapper(log):
+                                        # Create a minimal mock self object
+                                        class MockSelf:
+                                            pass
+                                        mock_self = MockSelf()
+                                        # Call the method with the mock self
+                                        return method(mock_self, log)
+                                    return parser_wrapper
+                                self._parsers[repo_name.lower()] = make_parser(parse_log_method, attr)
+                                print(f"Loaded parse_log (static) from {repo_name}/{py_file.name}::{attr_name}")
+                                break
             except Exception as e:
                 print(f"Warning: Could not load parser from {py_file}: {e}")
     
