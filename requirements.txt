@@ -1,6 +1,7 @@
 # Core dependencies
 datasets>=2.0.0
 docker>=6.0.0
+openai>=1.0.0
 
 # Testing
 pytest>=7.0.0

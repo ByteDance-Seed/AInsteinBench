@@ -51,7 +51,7 @@ results will be saved to `evaluation_results.json`.
 ## Evaluation
 
 
-#### Docker Setup
+### Docker Setup
 
 Before running evaluation, Pull the required images once:
 
@@ -88,7 +88,7 @@ Images correspond to specific repositories and pull requests (e.g., PySCF, AMReX
 
 </details>
 
-#### Questions/Answers Preparation
+### Questions/Answers Preparation
 
 Prepare the questions and answers in the required format. The answer filename should follow the corresponding `"question_id"`. For EinsteinToolkit type questions, the answer should be one file of C/C++/Fortran code. For Multi-SWE-bench type questions, the answer should be a patch file. 
 
@@ -131,9 +131,15 @@ index b1b680b69f..d2cb63e086 100644
 
 </details>
 
+You can use your favorite agent to work on questions and provide answers. We provide a minimal working agent in `scripts/run_agent.py`. You can run it by:
+```bash
+python scripts/run_agent.py \
+  --question-file data/questions/msb_converted.jsonl \
+  --api-key $OPENAI_API_KEY \
+  --output-dir outputs/
+```
 
-
-####  Run Evaluations
+###  Run Evaluations
 
 Evaluate the answer by running `python evaluate_questions.py --questions <questions_file> --answers <answers_dir>` with your questions file and answers directory. For example, to evaluate the example questions in `data/questions` and the reference answers in `data/answers`, run:
 ```bash
@@ -148,22 +154,6 @@ python evaluate_questions.py \
     --questions data/questions/msb_converted.jsonl \
     --answers data/answers \
     --output data/eval/msb_eval.json
-```
-
-
-### Convert Raw Data to AInsteinBench Question Format
-If you have questions in the original multi-swe-bench format or Einstein Toolkit format, we provide several handy scripts converting them to the AInsteinBench question format.
-```bash
-# Convert Einstein Toolkit dataset 
-python3 scripts/convert_et_to_unified.py \
-  --source local  --input data/raw/et_dataset.jsonl \
-  --output data/questions/et_questions.jsonl \
-  --thorn-to-tests curation/et/thorn_to_tests.txt
-
-# Convert Multi-SWE-bench dataset
-python3 scripts/convert_msb_to_unified.py \
-  --input data/raw/msb_dataset.jsonl \
-  --output data/questions/msb_questions.jsonl
 ```
 
 ## Repository Structure
@@ -193,11 +183,15 @@ AInsteinBench/
     └── test_config.py             # Config tests
 ```
 
-## Question Format
+## Data Curation
+
+
+
+### Question Format
 
 Both question types share a common structure with various question `"content"`, `"environment"`, `"answer"`, `"test"`, and `"scoring_config"`. Currently, we support the following types of questions:
 
-### EinsteinToolkit Question
+#### EinsteinToolkit Question
 
 The format should follow:
 ```json
@@ -242,7 +236,7 @@ The format should follow:
 ```
 For a full example, see `data/questions/et_converted.jsonl`.
 
-### Multi-SWE-bench Question
+#### Multi-SWE-bench Question
 
 The format should follow:
 ```json
@@ -282,9 +276,23 @@ The format should follow:
 For a full example, see `data/questions/msb_converted.jsonl`.
 
 
-## Configuration
+If you have questions in the original multi-swe-bench format or Einstein Toolkit format, we provide several handy scripts converting them to the AInsteinBench question format.
+```bash
+# Convert Einstein Toolkit dataset 
+python3 scripts/convert_et_to_unified.py \
+  --source local  --input data/raw/et_dataset.jsonl \
+  --output data/questions/et_questions.jsonl \
+  --thorn-to-tests curation/et/thorn_to_tests.txt
 
-### Einstein Toolkit
+# Convert Multi-SWE-bench dataset
+python3 scripts/convert_msb_to_unified.py \
+  --input data/raw/msb_dataset.jsonl \
+  --output data/questions/msb_questions.jsonl
+```
+
+### Configuration
+
+#### Einstein Toolkit
 
 Edit the relevant part of `curation/et/config.json`:
 
@@ -308,9 +316,7 @@ Edit the relevant part of `curation/et/config.json`:
 }
 ```
 
-### Multi-SWE-bench
-
-#### Adding New Parsers
+#### Multi-SWE-bench
 
 To add support for a new repository in Multi-SWE-bench, add log parser module with `parse_log` method into `curation/msb/NewRepo/`:
 
