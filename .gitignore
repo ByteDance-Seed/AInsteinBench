@@ -103,6 +103,8 @@ test_outputs_host*
 data/raw/et_sample_full.jsonl
 evaluation_results.json
 ainsteinbench_eval*.log
+outputs
+data/answers/agent*
 
 # scan results
 opensource_git_commit.log

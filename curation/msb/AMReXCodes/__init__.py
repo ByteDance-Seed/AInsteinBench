@@ -1,4 +1,3 @@
-"""AMReX repository handler for Multi-SWE-bench"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -13,6 +12,7 @@
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
 
+"""AMReX repository handler for Multi-SWE-bench"""
 from .amrex import AMReX
 
 __all__ = ["AMReX"]

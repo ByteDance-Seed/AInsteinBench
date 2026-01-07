@@ -1,8 +1,3 @@
-"""
-Environment management for AInsteinBench
-
-This module provides classes for setting up and managing evaluation environments.
-"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -16,6 +11,12 @@ This module provides classes for setting up and managing evaluation environments
 #  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
+"""
+Environment management for AInsteinBench
+
+This module provides classes for setting up and managing evaluation environments.
+"""
+
 
 import os
 import logging

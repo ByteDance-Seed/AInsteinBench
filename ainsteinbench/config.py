@@ -1,9 +1,3 @@
-"""
-Configuration management for AInsteinBench
-
-This module provides the ConfigManager class for loading and managing
-configuration from JSON files.
-"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -17,6 +11,13 @@ configuration from JSON files.
 #  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
+"""
+Configuration management for AInsteinBench
+
+This module provides the ConfigManager class for loading and managing
+configuration from JSON files.
+"""
+
 
 import os
 import json

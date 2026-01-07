@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""
-Convert Einstein Toolkit dataset to AInsteinBench unified format
-
-This script converts ET dataset entries (from HuggingFace or local files)
-to the unified AInsteinBench question format.
-"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -18,6 +11,14 @@ to the unified AInsteinBench question format.
 #  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
+#!/usr/bin/env python3
+"""
+Convert Einstein Toolkit dataset to AInsteinBench unified format
+
+This script converts ET dataset entries (from HuggingFace or local files)
+to the unified AInsteinBench question format.
+"""
+
 
 import sys
 import os

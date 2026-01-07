@@ -1,8 +1,3 @@
-#!/usr/bin/env python3
-"""
-Collect pass@n results for multiple models (Claude4 and GPT4o).
-Handles varying example counts across commits by finding common examples.
-"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -16,6 +11,12 @@ Handles varying example counts across commits by finding common examples.
 #  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
+#!/usr/bin/env python3
+"""
+Collect pass@n results for multiple models (Claude4 and GPT4o).
+Handles varying example counts across commits by finding common examples.
+"""
+
 
 
 import os

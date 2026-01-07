@@ -1,11 +1,3 @@
-#!/usr/bin/env python3
-"""
-QPM (Queries Per Minute) and TPM (Tokens Per Minute) Test for Einstein Toolkit API
-
-This script tests the API performance by measuring:
-- QPM: Number of API queries completed per minute
-- TPM: Number of tokens processed per minute (input + output)
-"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -19,6 +11,15 @@ This script tests the API performance by measuring:
 #  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
+#!/usr/bin/env python3
+"""
+QPM (Queries Per Minute) and TPM (Tokens Per Minute) Test for Einstein Toolkit API
+
+This script tests the API performance by measuring:
+- QPM: Number of API queries completed per minute
+- TPM: Number of tokens processed per minute (input + output)
+"""
+
 
 
 import os

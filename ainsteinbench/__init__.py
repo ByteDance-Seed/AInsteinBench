@@ -1,10 +1,3 @@
-"""
-AInsteinBench: A Coding Agent Benchmark for Scientific Tasks
-
-This package provides a unified framework for evaluating LLMs on scientific
-computing tasks, including Einstein Toolkit code generation and Multi-SWE-bench
-issue resolution.
-"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -18,6 +11,14 @@ issue resolution.
 #  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
+"""
+AInsteinBench: A Coding Agent Benchmark for Scientific Tasks
+
+This package provides a unified framework for evaluating LLMs on scientific
+computing tasks, including Einstein Toolkit code generation and Multi-SWE-bench
+issue resolution.
+"""
+
 
 __version__ = "0.1.0"
 __author__ = "AInsteinBench Team"

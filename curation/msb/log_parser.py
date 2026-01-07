@@ -1,9 +1,3 @@
-"""
-Log Parser for Multi-SWE-bench
-
-This module dynamically loads parse_log functions from repo-specific modules
-under the curation/msb directory.
-"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -18,6 +12,12 @@ under the curation/msb directory.
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
 
+"""
+Log Parser for Multi-SWE-bench
+
+This module dynamically loads parse_log functions from repo-specific modules
+under the curation/msb directory.
+"""
 import os
 import importlib.util
 from typing import Optional, Any

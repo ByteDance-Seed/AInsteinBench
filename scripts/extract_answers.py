@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""
-Extract reference answers from unified question files and save to data/answers/
-
-This script reads questions from data/questions/*.jsonl and extracts the
-reference answers, saving them to data/answers/ with appropriate file extensions.
-"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -18,6 +11,14 @@ reference answers, saving them to data/answers/ with appropriate file extensions
 #  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
+#!/usr/bin/env python3
+"""
+Extract reference answers from unified question files and save to data/answers/
+
+This script reads questions from data/questions/*.jsonl and extracts the
+reference answers, saving them to data/answers/ with appropriate file extensions.
+"""
+
 
 import sys
 import os

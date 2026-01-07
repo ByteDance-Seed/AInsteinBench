@@ -1,6 +1,3 @@
-"""
-Einstein Toolkit specific evaluation components
-"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -14,6 +11,10 @@ Einstein Toolkit specific evaluation components
 #  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
+"""
+Einstein Toolkit specific evaluation components
+"""
+
 
 from .et_environment import ETEnvironment
 

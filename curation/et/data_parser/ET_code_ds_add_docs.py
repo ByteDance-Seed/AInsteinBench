@@ -1,8 +1,3 @@
-#!/usr/bin/env python3
-"""
-Script to enhance the ET_code_with_context dataset by adding documentation files.
-Adds .tex files from doc/ folders and README files to provide richer context.
-"""
 # Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
 
 #  Licensed under the Apache License, Version 2.0 (the "License");
@@ -16,7 +11,13 @@ Adds .tex files from doc/ folders and README files to provide richer context.
 #  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
+#!/usr/bin/env python3
 
+
+"""
+Script to enhance the ET_code_with_context dataset by adding documentation files.
+Adds .tex files from doc/ folders and README files to provide richer context.
+"""
 import os
 import glob
 from datasets import load_dataset
