@@ -427,6 +427,11 @@ class AMReX(Instance):
         # If we saw a failure but no explicit test failure marker
         if has_failure and not has_success:
             failed_tests.add("amrex_test")
+
+        # A failure marker wins over an earlier "SUCCESS" line (e.g. "Build SUCCESS: 1D"
+        # before "TEST_RESULT: FAIL"); TestResult rejects a test that is both passed and failed.
+        if "amrex_test" in failed_tests:
+            passed_tests.discard("amrex_test")
         
         # If we didn't see explicit pass/fail, infer from log content
         if not has_success and not has_failure:
